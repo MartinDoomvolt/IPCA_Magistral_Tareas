@@ -26,38 +26,6 @@ Este repositorio contiene una colección completa de **15 ejercicios de recursiv
 
 ---
 
-## 🛠️ Requisitos Previos
-
-* **Java JDK:** Versión 8 o superior instalada.
-* **IDE / Editor:** Visual Studio Code, IntelliJ IDEA, Eclipse o cualquier consola de comandos.
-
----
-
-## 🚀 Cómo Ejecutar el Proyecto
-
-### Opción 1: Usando el script automático (Windows)
-Simplemente ejecuta el script `run.bat` desde la terminal o haciendo doble clic:
-```bash
-.\run.bat
-```
-
-### Opción 2: Compilación y Ejecución Manual
-1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/MartinDoomvolt/IPCA_Magistral_Tareas.git
-   cd IPCA_Magistral_Tareas
-   ```
-2. Compila todos los archivos `.java`:
-   ```bash
-   javac *.java
-   ```
-3. Ejecuta la clase principal:
-   ```bash
-   java Main
-   ```
-
----
-
 ## 📁 Estructura del Proyecto
 
 ```text
@@ -78,6 +46,6 @@ IPCA_Magistral_Tareas/
 ├── Opcion13.java      # Binario
 ├── Opcion14.java      # Palíndromo
 ├── Opcion15.java      # Torres de Hanoi
-├── run.bat            # Script de compilación y ejecución rápida
+├── run.bat            # Script de ejecución
 └── README.md          # Documentación del proyecto
 ```
